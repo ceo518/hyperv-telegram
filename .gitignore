@@ -1,0 +1,14 @@
+dev.bat
+
+# Telegram 登入資料（tdata 內含登入 session，絕對不要上傳）
+tdata/
+Sharefolder/
+
+# 捷徑檔會寫入本機路徑
+*.lnk
+
+# Hyper-V 虛擬硬碟與映像檔（體積大，也可能含有帳號或授權資料）
+*.vhd
+*.vhdx
+*.avhdx
+*.iso
